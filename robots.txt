@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaigo-job.shiokonbu.com/sitemap.xml
