@@ -3,6 +3,8 @@
 介護の求人だけのサイト（https://kaigo-job.shiokonbu.com）。
 
 - 作り方：`python3 tools/build.py /tmp/out` で確かめてから、`python3 tools/build.py` でリポジトリ直下に書き出す。HTMLを直接直さない
+- 見た目を見本の求人で確かめるとき：`python3 tools/build.py /tmp/out2 <見本のフォルダ>`。見本はリポジトリに入れない
+- 画面の並びと操作は、Airbnbの体験タブ（2026年12月に確認）を手本にしている。ロゴ・アイコン・写真・色は写さない
 - 求人は `jobs/<英数字の名前>.json` に1件1ファイル。項目は `tools/build.py` の `MUST` と `load()` を見る
 - 会社名・住所・連絡先・仕事の内容・働く場所・賃金のどれかが欠けていると、作成が止まる
 
